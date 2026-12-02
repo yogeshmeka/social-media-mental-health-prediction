@@ -1,0 +1,6 @@
+.DS_Store
+*.mp4
+*.mov
+__pycache__/
+.ipynb_checkpoints/
+.venv/
